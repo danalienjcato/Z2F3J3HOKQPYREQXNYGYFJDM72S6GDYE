@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10T04:27:55.930379+00:00",
+  "updated_at": "2026-12-10T20:02:41.422770+00:00",
   "sources": {
     "FOMC": {
       "ok": true,
-      "checked_at": "2026-12-10T04:27:55.930379+00:00",
+      "checked_at": "2026-12-10T20:02:41.422770+00:00",
       "count": 15
     },
     "CPI": {
       "ok": false,
-      "checked_at": "2026-12-10T04:27:55.930379+00:00",
+      "checked_at": "2026-12-10T20:02:41.422770+00:00",
       "error": "HTTP Error 403: Forbidden"
     },
     "PPI": {
       "ok": false,
-      "checked_at": "2026-12-10T04:27:55.930379+00:00",
+      "checked_at": "2026-12-10T20:02:41.422770+00:00",
       "error": "HTTP Error 403: Forbidden"
     }
   },

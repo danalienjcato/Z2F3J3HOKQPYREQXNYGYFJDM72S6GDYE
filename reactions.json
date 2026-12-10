@@ -1,18 +1,52 @@
 {
-  "updated_at": "2026-12-10T04:27:56.389111+00:00",
+  "updated_at": "2026-12-10T20:02:43.194338+00:00",
   "eligible_count": 39,
-  "missing_count": 1,
-  "missing_events": [
+  "missing_count": 0,
+  "missing_events": [],
+  "complete": true,
+  "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
+  "items": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "category": "FOMC",
       "title": "Federal Reserve issues FOMC statement",
-      "release_time_utc": "2026-12-09T19:00:00+00:00"
-    }
-  ],
-  "complete": false,
-  "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
-  "items": [
+      "published": "2026-12-09T19:00:00+00:00",
+      "release_time_utc": "2026-12-09T19:00:00+00:00",
+      "baseline": 3785.375,
+      "moves": {
+        "1": -30.174,
+        "5": -34.605,
+        "15": -61.945,
+        "30": -53.04,
+        "60": 5.206
+      },
+      "spikes": {
+        "1": {
+          "up_usd": 0,
+          "down_usd": 35.53,
+          "first_minute_direction": "DOWN"
+        },
+        "5": {
+          "up_usd": 0,
+          "down_usd": 38.84,
+          "first_minute_direction": "DOWN"
+        },
+        "15": {
+          "up_usd": 0,
+          "down_usd": 66.06,
+          "first_minute_direction": "DOWN"
+        },
+        "30": {
+          "up_usd": 0,
+          "down_usd": 67.68,
+          "first_minute_direction": "DOWN"
+        }
+      },
+      "source": "Dukascopy XAUUSD BID M1",
+      "timing_source": "Scheduled 08:30 ET BLS release or 14:00 ET FOMC release",
+      "method_version": 3,
+      "unit": "USD/oz"
+    },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "category": "FOMC",
@@ -1609,14 +1643,8 @@
     "2026-11-10": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-11-13": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-11-18": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
-    "2026-12-09": "RuntimeError: Dukascopy: HTTP Error 503: Service Unavailable; HistData: HistData has no XAUUSD M1 bars for (2026, 12)"
+    "2026-12-09": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1"
   },
-  "retry": {
-    "2026-12-09": {
-      "failures": 1,
-      "last_error": "RuntimeError: Dukascopy: HTTP Error 503: Service Unavailable; HistData: HistData has no XAUUSD M1 bars for (2026, 12)",
-      "next_attempt": "2026-12-10T04:42:56.389111+00:00"
-    }
-  },
+  "retry": {},
   "backup_configured": false
 }
