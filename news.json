@@ -1,23 +1,30 @@
 {
-  "updated_at": "2026-12-11T10:05:03.192406+00:00",
+  "updated_at": "2026-12-12T03:12:59.179719+00:00",
   "sources": {
     "FOMC": {
       "ok": true,
-      "checked_at": "2026-12-11T10:05:03.192406+00:00",
+      "checked_at": "2026-12-12T03:12:59.179719+00:00",
       "count": 15
     },
     "CPI": {
-      "ok": false,
-      "checked_at": "2026-12-11T10:05:03.192406+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "checked_at": "2026-12-12T03:12:59.179719+00:00",
+      "count": 12
     },
     "PPI": {
-      "ok": false,
-      "checked_at": "2026-12-11T10:05:03.192406+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "checked_at": "2026-12-12T03:12:59.179719+00:00",
+      "count": 12
     }
   },
   "items": [
+    {
+      "category": "CPI",
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "published": "2026-12-10T13:00:44.161000+00:00",
+      "summary": ""
+    },
     {
       "category": "FOMC",
       "title": "Federal Reserve issues FOMC statement",
