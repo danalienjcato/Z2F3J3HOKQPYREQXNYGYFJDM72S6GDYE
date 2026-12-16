@@ -1,23 +1,30 @@
 {
-  "updated_at": "2026-12-15T08:00:00.788419+00:00",
+  "updated_at": "2026-12-16T03:37:03.884938+00:00",
   "sources": {
     "FOMC": {
       "ok": true,
-      "checked_at": "2026-12-15T08:00:00.788419+00:00",
+      "checked_at": "2026-12-16T03:37:03.884938+00:00",
       "count": 15
     },
     "CPI": {
       "ok": true,
-      "checked_at": "2026-12-15T08:00:00.788419+00:00",
+      "checked_at": "2026-12-16T03:37:03.884938+00:00",
       "count": 12
     },
     "PPI": {
       "ok": true,
-      "checked_at": "2026-12-15T08:00:00.788419+00:00",
+      "checked_at": "2026-12-16T03:37:03.884938+00:00",
       "count": 12
     }
   },
   "items": [
+    {
+      "category": "PPI",
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "published": "2026-12-15T12:50:26.859000+00:00",
+      "summary": ""
+    },
     {
       "category": "CPI",
       "title": "CPI for all items decreases 0.1% in November; gasoline falls",

@@ -1,11 +1,52 @@
 {
-  "updated_at": "2026-12-15T08:00:01.224109+00:00",
-  "eligible_count": 40,
+  "updated_at": "2026-12-16T03:37:04.479719+00:00",
+  "eligible_count": 41,
   "missing_count": 0,
   "missing_events": [],
   "complete": true,
   "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
   "items": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "category": "PPI",
+      "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
+      "published": "2026-12-15T12:50:26.859000+00:00",
+      "release_time_utc": "2026-12-15T13:30:00+00:00",
+      "baseline": 3707.405,
+      "moves": {
+        "1": -7.59,
+        "5": -6.56,
+        "15": -17.09,
+        "30": -32.59,
+        "60": -23.52
+      },
+      "spikes": {
+        "1": {
+          "up_usd": 1.26,
+          "down_usd": 9.35,
+          "first_minute_direction": "DOWN"
+        },
+        "5": {
+          "up_usd": 1.26,
+          "down_usd": 9.35,
+          "first_minute_direction": "DOWN"
+        },
+        "15": {
+          "up_usd": 1.26,
+          "down_usd": 17.467,
+          "first_minute_direction": "DOWN"
+        },
+        "30": {
+          "up_usd": 1.26,
+          "down_usd": 34.07,
+          "first_minute_direction": "DOWN"
+        }
+      },
+      "source": "Dukascopy XAUUSD BID M1",
+      "timing_source": "Scheduled 08:30 ET BLS release or 14:00 ET FOMC release",
+      "method_version": 3,
+      "unit": "USD/oz"
+    },
     {
       "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
       "category": "CPI",
@@ -1685,7 +1726,8 @@
     "2026-11-13": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-11-18": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-12-09": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
-    "2026-12-10": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1"
+    "2026-12-10": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
+    "2026-12-15": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1"
   },
   "retry": {},
   "backup_configured": false
