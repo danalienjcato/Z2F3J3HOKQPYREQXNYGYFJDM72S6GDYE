@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-30T14:44:23.179229+00:00",
+  "updated_at": "2026-12-30T20:56:04.289645+00:00",
   "market": "Dukascopy USA500.IDX/USD CFD index (not exchange futures or ^GSPC)",
   "method": "Dukascopy USA500 BID M1 OHLC; pre-release close to 1/5/15/30-minute highs and lows in index points; no tick-level ordering or causality inference",
-  "eligible_count": 41,
-  "missing_count": 0,
-  "missing_events": [],
-  "complete": true,
+  "eligible_count": 42,
+  "missing_count": 1,
+  "missing_events": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "category": "FOMC",
+      "release_time_utc": "2026-12-30T19:00:00+00:00"
+    }
+  ],
+  "complete": false,
   "items": [
     {
       "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
@@ -1566,6 +1572,13 @@
       "method_version": 2
     }
   ],
-  "checks": {},
-  "retry": {}
+  "checks": {
+    "2026-12-30": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "retry": {
+    "2026-12-30": {
+      "last_error": "HTTPError: HTTP Error 404: Not Found",
+      "last_attempt": "2026-12-30T20:56:04.289645+00:00"
+    }
+  }
 }

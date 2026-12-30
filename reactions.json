@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-30T14:44:23.082619+00:00",
-  "eligible_count": 41,
-  "missing_count": 0,
-  "missing_events": [],
-  "complete": true,
+  "updated_at": "2026-12-30T20:55:29.241935+00:00",
+  "eligible_count": 42,
+  "missing_count": 1,
+  "missing_events": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "category": "FOMC",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "release_time_utc": "2026-12-30T19:00:00+00:00"
+    }
+  ],
+  "complete": false,
   "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
   "items": [
     {
@@ -1727,8 +1734,15 @@
     "2026-11-18": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-12-09": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-12-10": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
-    "2026-12-15": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1"
+    "2026-12-15": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
+    "2026-12-30": "RuntimeError: Dukascopy: <urlopen error timed out>; HistData: HistData has no XAUUSD M1 bars for (2026, 12)"
   },
-  "retry": {},
+  "retry": {
+    "2026-12-30": {
+      "failures": 1,
+      "last_error": "RuntimeError: Dukascopy: <urlopen error timed out>; HistData: HistData has no XAUUSD M1 bars for (2026, 12)",
+      "next_attempt": "2026-12-30T21:10:29.241935+00:00"
+    }
+  },
   "backup_configured": false
 }

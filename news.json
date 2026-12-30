@@ -1,23 +1,30 @@
 {
-  "updated_at": "2026-12-30T14:44:22.774252+00:00",
+  "updated_at": "2026-12-30T20:55:28.799023+00:00",
   "sources": {
     "FOMC": {
       "ok": true,
-      "checked_at": "2026-12-30T14:44:22.774252+00:00",
+      "checked_at": "2026-12-30T20:55:28.799023+00:00",
       "count": 15
     },
     "CPI": {
       "ok": true,
-      "checked_at": "2026-12-30T14:44:22.774252+00:00",
+      "checked_at": "2026-12-30T20:55:28.799023+00:00",
       "count": 12
     },
     "PPI": {
       "ok": true,
-      "checked_at": "2026-12-30T14:44:22.774252+00:00",
+      "checked_at": "2026-12-30T20:55:28.799023+00:00",
       "count": 12
     }
   },
   "items": [
+    {
+      "category": "FOMC",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published": "2026-12-30T19:00:00+00:00",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+    },
     {
       "category": "PPI",
       "title": "PPI for final demand decreases 0.1% in November; goods decline 1.4%; services rise 0.5%",
