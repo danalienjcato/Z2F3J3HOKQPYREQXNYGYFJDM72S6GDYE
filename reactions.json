@@ -1,18 +1,52 @@
 {
-  "updated_at": "2026-12-30T20:55:29.241935+00:00",
+  "updated_at": "2026-12-31T01:34:22.268787+00:00",
   "eligible_count": 42,
-  "missing_count": 1,
-  "missing_events": [
+  "missing_count": 0,
+  "missing_events": [],
+  "complete": true,
+  "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
+  "items": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "category": "FOMC",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "release_time_utc": "2026-12-30T19:00:00+00:00"
-    }
-  ],
-  "complete": false,
-  "method": "XAUUSD BID M1 OHLC. Spike extrema measured from pre-release minute close to maximum high/minimum low during first 1, 5, 15 and 30 minutes. First-minute direction uses first minute close. No tick-level first move or causality claim.",
-  "items": [
+      "published": "2026-12-30T19:00:00+00:00",
+      "release_time_utc": "2026-12-30T19:00:00+00:00",
+      "baseline": 3525.685,
+      "moves": {
+        "1": 1.49,
+        "5": 3.08,
+        "15": 7.77,
+        "30": 3.37,
+        "60": -4.87
+      },
+      "spikes": {
+        "1": {
+          "up_usd": 1.55,
+          "down_usd": 1.28,
+          "first_minute_direction": "UP"
+        },
+        "5": {
+          "up_usd": 4.32,
+          "down_usd": 1.28,
+          "first_minute_direction": "UP"
+        },
+        "15": {
+          "up_usd": 8.22,
+          "down_usd": 1.28,
+          "first_minute_direction": "UP"
+        },
+        "30": {
+          "up_usd": 11.35,
+          "down_usd": 1.28,
+          "first_minute_direction": "UP"
+        }
+      },
+      "source": "Dukascopy XAUUSD BID M1",
+      "timing_source": "Scheduled 08:30 ET BLS release or 14:00 ET FOMC release",
+      "method_version": 3,
+      "unit": "USD/oz"
+    },
     {
       "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
       "category": "PPI",
@@ -1735,14 +1769,8 @@
     "2026-12-09": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-12-10": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
     "2026-12-15": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1",
-    "2026-12-30": "RuntimeError: Dukascopy: <urlopen error timed out>; HistData: HistData has no XAUUSD M1 bars for (2026, 12)"
+    "2026-12-30": "source=Dukascopy XAUUSD BID M1, candles=1440, events=1, matched=1"
   },
-  "retry": {
-    "2026-12-30": {
-      "failures": 1,
-      "last_error": "RuntimeError: Dukascopy: <urlopen error timed out>; HistData: HistData has no XAUUSD M1 bars for (2026, 12)",
-      "next_attempt": "2026-12-30T21:10:29.241935+00:00"
-    }
-  },
+  "retry": {},
   "backup_configured": false
 }
