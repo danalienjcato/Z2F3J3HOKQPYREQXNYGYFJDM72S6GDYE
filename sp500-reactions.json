@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:31:41.845492+00:00",
+  "updated_at": "2026-12-31T16:40:30.090940+00:00",
   "market": "Dukascopy USA500.IDX/USD CFD index (not exchange futures or ^GSPC)",
   "method": "Dukascopy USA500 BID M1 OHLC; pre-release close to 1/5/15/30-minute highs and lows in index points; no tick-level ordering or causality inference",
   "eligible_count": 42,
@@ -1578,7 +1578,7 @@
   "retry": {
     "2026-12-30": {
       "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "last_attempt": "2026-12-31T08:31:41.845492+00:00"
+      "last_attempt": "2026-12-31T16:40:30.090940+00:00"
     }
   }
 }
