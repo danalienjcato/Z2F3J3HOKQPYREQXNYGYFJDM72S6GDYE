@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:16:43.959347+00:00",
+  "updated_at": "2027-01-01T23:45:00.316899+00:00",
   "market": "Dukascopy USA500.IDX/USD CFD index (not exchange futures or ^GSPC)",
   "method": "Dukascopy USA500 BID M1 OHLC; pre-release close to 1/5/15/30-minute highs and lows in index points; no tick-level ordering or causality inference",
   "eligible_count": 42,
