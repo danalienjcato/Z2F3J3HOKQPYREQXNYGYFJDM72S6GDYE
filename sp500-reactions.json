@@ -1,18 +1,50 @@
 {
-  "updated_at": "2027-01-01T02:45:55.309989+00:00",
+  "updated_at": "2027-01-01T10:18:08.379194+00:00",
   "market": "Dukascopy USA500.IDX/USD CFD index (not exchange futures or ^GSPC)",
   "method": "Dukascopy USA500 BID M1 OHLC; pre-release close to 1/5/15/30-minute highs and lows in index points; no tick-level ordering or causality inference",
   "eligible_count": 42,
-  "missing_count": 1,
-  "missing_events": [
+  "missing_count": 0,
+  "missing_events": [],
+  "complete": true,
+  "items": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "category": "FOMC",
-      "release_time_utc": "2026-12-30T19:00:00+00:00"
-    }
-  ],
-  "complete": false,
-  "items": [
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "release_time_utc": "2026-12-30T19:00:00+00:00",
+      "baseline": 7317.828,
+      "spikes": {
+        "1": {
+          "up_points": 4.901,
+          "down_points": 0.775,
+          "first_minute_direction": "UP"
+        },
+        "5": {
+          "up_points": 5.394,
+          "down_points": 1.039,
+          "first_minute_direction": "UP"
+        },
+        "15": {
+          "up_points": 6.393,
+          "down_points": 2.896,
+          "first_minute_direction": "UP"
+        },
+        "30": {
+          "up_points": 6.393,
+          "down_points": 14.744,
+          "first_minute_direction": "UP"
+        }
+      },
+      "moves": {
+        "1": 4.901,
+        "5": 0.967,
+        "15": -1.895,
+        "30": -12.893
+      },
+      "source": "Dukascopy USA500IDXUSD BID M1",
+      "unit": "index points",
+      "method_version": 2
+    },
     {
       "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
       "category": "PPI",
@@ -1573,12 +1605,7 @@
     }
   ],
   "checks": {
-    "2026-12-30": "TimeoutError: The read operation timed out"
+    "2026-12-30": "bars=1440, matched=1"
   },
-  "retry": {
-    "2026-12-30": {
-      "last_error": "TimeoutError: The read operation timed out",
-      "last_attempt": "2027-01-01T02:45:55.309989+00:00"
-    }
-  }
+  "retry": {}
 }
